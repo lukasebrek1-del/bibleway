@@ -1,0 +1,7 @@
+{
+  "name": "BIBLEWAY",
+  "description": "A peaceful, Christ-centered application for daily scripture engagement, community prayer, and spiritual growth.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
